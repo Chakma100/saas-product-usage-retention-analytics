@@ -1,0 +1,5 @@
+stage,users,previous_stage_users,conversion_from_previous_pct,conversion_from_signup_pct,users_dropped,dropoff_rate_pct
+Signup,3000,,,100.0,,
+Login,2985,3000.0,99.5,99.5,15.0,0.5
+Feature Usage,2943,2985.0,98.5929648241206,98.1,42.0,1.407035175879397
+Activation,2189,2943.0,74.37988447162759,72.96666666666667,754.0,25.620115528372413

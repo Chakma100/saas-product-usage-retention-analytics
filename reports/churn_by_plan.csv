@@ -1,0 +1,4 @@
+plan_type,total_subscriptions,cancelled_subscriptions,churn_rate_pct
+Basic,870,212,24.367816091954023
+Enterprise,315,73,23.174603174603174
+Pro,741,170,22.941970310391362

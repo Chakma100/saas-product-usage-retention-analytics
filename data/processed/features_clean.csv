@@ -1,0 +1,9 @@
+feature_id,feature_name,feature_category,launch_date
+1,Dashboard,Analytics,2025-01-01
+2,Reports,Analytics,2025-01-15
+3,Team Collaboration,Collaboration,2025-02-01
+4,API Integration,Integration,2025-03-01
+5,Automation,Productivity,2025-04-01
+6,Advanced Analytics,Analytics,2025-06-01
+7,Export Tools,Productivity,2025-08-01
+8,AI Assistant,AI,2025-10-01

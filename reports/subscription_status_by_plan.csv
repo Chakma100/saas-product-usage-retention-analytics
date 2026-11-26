@@ -1,0 +1,8 @@
+plan_type,subscription_status,total_subscriptions
+Basic,active,658
+Basic,cancelled,212
+Enterprise,active,242
+Enterprise,cancelled,73
+Free,free,1074
+Pro,active,571
+Pro,cancelled,170

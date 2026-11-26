@@ -1,0 +1,6 @@
+dataset,total_rows,total_columns,missing_values,missing_percentage,duplicate_rows,memory_usage_mb
+Users,3000,6,0,0.0,0,0.25
+Events,96769,6,48368,8.33,0,7.15
+Subscriptions,3000,7,3619,17.23,0,0.21
+Payments,10702,6,0,0.0,0,0.69
+Features,8,4,0,0.0,0,0.0
